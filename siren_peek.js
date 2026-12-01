@@ -7,12 +7,12 @@
      she ducks and pops up somewhere else behind the team. Hover: she rises a bit more and says a line beside her. Click: a line signed
      "- S.", then she ducks and moves.
    - WANDER (Helm 23 Nov: "make her a water drop ... she moves around and looks at you with white eyes"): everywhere else (the
-     Lighthouse, /app) she is a pink water drop that glides from spot to spot along the page edges and corners every 8-15 s, tip to the
+     Lighthouse, /app) she is a golden water drop that glides from spot to spot along the page edges and corners every 8-15 s, tip to the
      edge, hanging from the top like a drip; her two white eyes follow the pointer and blink now and then.
    Her eyes follow the pointer in both. Hover her three times and she gives up the act. Self-contained: no libraries, no data, no network. */
 (function () {
   if (window.__sirenPeek) return; window.__sirenPeek = true;
-  var SVG = "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'><defs><radialGradient id='sirenShine' cx='40%' cy='60%' r='70%'><stop offset='0' stop-color='#f25ca8'/><stop offset='1' stop-color='#ec4899'/></radialGradient></defs><g><path d='M27 14 C38 10 54 14 66 22 C80 31 85 48 81 63 C76 80 60 88 46 86 C29 84 15 71 15 55 C15 42 17 24 27 14 Z' fill='url(#sirenShine)'/></g><g class='siren-eyes'><g class='siren-blink'><ellipse cx='52' cy='41' rx='3.8' ry='6.4' fill='#fff' transform='rotate(-12 52 41)'/><ellipse cx='65' cy='39' rx='3.8' ry='6.4' fill='#fff' transform='rotate(-12 65 39)'/></g></g></svg>";
+  var SVG = "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'><defs><radialGradient id='sirenShine' cx='40%' cy='60%' r='70%'><stop offset='0' stop-color='#f6d675'/><stop offset='1' stop-color='#f0c445'/></radialGradient></defs><g><path d='M27 14 C38 10 54 14 66 22 C80 31 85 48 81 63 C76 80 60 88 46 86 C29 84 15 71 15 55 C15 42 17 24 27 14 Z' fill='url(#sirenShine)'/></g><g class='siren-eyes'><g class='siren-blink'><ellipse cx='52' cy='41' rx='3.8' ry='6.4' fill='#fff' transform='rotate(-12 52 41)'/><ellipse cx='65' cy='39' rx='3.8' ry='6.4' fill='#fff' transform='rotate(-12 65 39)'/></g></g></svg>";
   /* Her voice (Helm 23 Nov): "cute but not", "a very acid sense of humor". Soft face, sharp tongue: the acid lands on the work, the crew's
      habits and herself, never on a visitor's looks, money or brains. Public pages (tradal.co) get the set aimed at the crew and herself;
      the Lighthouse sets window.__sirenPrivate = true and gets the full set, the lines aimed at "you" included. No invented numbers. */
@@ -25,7 +25,7 @@
     "Your stop-loss called. It misses you.", "Imagine having to place your own orders.", "How can someone stay so long in front of a screen?",
     "If you need to talk to someone, leave a message. They're enjoying life.", "If you have any strategy that works, send it to me. Please. I'll wait.", "I wish you had a good trading system. I really do."];
   var CONTACT = ["If you need to talk to someone, leave a message. They're enjoying life.", "Message them? They're busy backtesting. You should do the same.",
-    "Connect? Cute. They don't network. They backtest.", "Contact info? You're looking at it. Pink, round, unimpressed."];
+    "Connect? Cute. They don't network. They backtest.", "Contact info? You're looking at it. Golden, round, unimpressed."];
   var SCREEN = ["How can someone stay so long in front of a screen?", "Still here? Blink. Stretch. Then back to work.",
     "That's a long time to stare at a screen. Even for me."];
   var L = {
@@ -34,7 +34,7 @@
       : VISITOR.concat(["No profile, no invite. Still here.", "Don't wave. I'm undercover."]),
     click: PRIV ? ["Thanks for the click. The to-do list sends its regards.", "'Tested'? Once, on a Tuesday, with feeling.",
         "Every strategy is genius until Monday's open.", "Optimism is lovely. Stop-losses are lovelier.",
-        "I don't break things. I just point at what's already broken.", "I'd sugarcoat it, but I'm already pink enough.",
+        "I don't break things. I just point at what's already broken.", "I'd sugarcoat it, but I'm already golden enough.",
         "How can someone stay so long in front of a screen?"]
       : VISITOR.concat(["Every strategy is genius until Monday's open.", "Optimism is lovely. Stop-losses are lovelier."]),
     behind: (PRIV ? [] : VISITOR).concat(["Five AI agents and a captain. Somebody has to supervise the adults.",
@@ -88,7 +88,7 @@
     + ".siren-wrap{position:absolute;width:74px;height:70px;overflow:hidden;pointer-events:none}"
     + ".siren-wrap .siren-peek{position:absolute;left:4px;top:100%;z-index:auto}"
     + ".siren-bubble{position:fixed;z-index:2147483001;max-width:240px;padding:9px 12px;border-radius:12px;background:#14181f;color:#F6F9FC;font:500 13px/1.35 system-ui,-apple-system,Segoe UI,sans-serif;box-shadow:0 6px 18px rgba(7,42,77,.3);opacity:0;transition:opacity .25s;pointer-events:none}"
-    + ".siren-bubble b{color:#f28db2;font-weight:600}"
+    + ".siren-bubble b{color:#f2d07c;font-weight:600}"
     + "@media (prefers-reduced-motion:reduce){.siren-peek,.siren-peek .siren-eyes{transition:none}.siren-peek svg,.siren-peek .siren-blink{animation:none}}";
   function pick(a) { return a[Math.floor(Math.random() * a.length)]; }
   var el, eye, bub, cur = null, last = null, mode = "corner", busy = false, hovers = 0;
